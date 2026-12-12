@@ -1,0 +1,6 @@
+{
+  "name": "Fuji Recipes",
+  "description": "Fujifilm Filmsimulations-Rezepte verwalten, filtern und teilen für X-Trans III bis V.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer Camera Body -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M34,36 h12 l4,-6 h16 l4,6 h18 c3.3,0 6,2.7 6,6 v28 c0,3.3 -2.7,6 -6,6 H34 c-3.3,0 -6,-2.7 -6,-6 V42 c0,-3.3 2.7,-6 6,-6 z" />
+    <!-- Top Dial Accent -->
+    <path
+        android:fillColor="#D35400"
+        android:pathData="M38,32 h8 v4 h-8 z M68,32 h10 v4 h-10 z" />
+    <!-- Lens Ring -->
+    <path
+        android:fillColor="#1C1B1F"
+        android:pathData="M54,56 m-14,0 a14,14 0 1,0 28,0 a14,14 0 1,0 -28,0" />
+    <!-- Inner Lens Glass -->
+    <path
+        android:fillColor="#D35400"
+        android:pathData="M54,56 m-8,0 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0" />
+    <!-- Lens Reflection -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:alpha="0.6"
+        android:pathData="M50,52 a5,5 0 0,1 6,-2 a5,5 0 0,0 -4,4 z" />
+    <!-- Red Dot / Fuji Badge -->
+    <path
+        android:fillColor="#E74C3C"
+        android:pathData="M36,44 m-2,0 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+</vector>
